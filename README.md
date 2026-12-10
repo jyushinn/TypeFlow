@@ -1,8 +1,8 @@
-# TypeFlow for Android
+# TypeFlow for Android — Automatic Chinese–English Text Spacing
 
-Automatic text spacing for mixed-script Android interfaces. TypeFlow adds visual gaps without inserting space characters and uses Android's native line breaking and hyphenation.
+TypeFlow is an Android typography library that adds visual spacing between Chinese characters and Latin letters or digits in `TextView` and `EditText`. It preserves the original text for editing and copying and uses Android's native line breaking and hyphenation.
 
-[简体中文](README.zh-CN.md)
+[Download sample APK](https://github.com/jyushinn/TypeFlow/releases/download/v0.1.0/TypeFlow-0.1.0.apk) · [Download AAR](https://github.com/jyushinn/TypeFlow/releases/download/v0.1.0/typeflow-view-release.aar) · [Release notes](https://github.com/jyushinn/TypeFlow/releases) · [简体中文](README.zh-CN.md)
 
 ## What TypeFlow does
 
@@ -14,7 +14,9 @@ TypeFlow sets fallback values for Android's line-breaking and hyphenation settin
 
 ## Run the sample
 
-Open the project in Android Studio with Android SDK Platform 37 and JDK 17 or newer. Run `sample` to compare spacing with the switch, edit text, and copy it. Resize the window to see how spacing behaves when lines wrap.
+To see automatic spacing, install the sample APK on Android 13 (API 33) or later and toggle spacing on `连接Wi-Fi后重试`. Resize the window to compare narrow layouts, or edit and copy the text to check that the original characters stay intact.
+
+To build from source, open the project in Android Studio with Android SDK Platform 37 and JDK 17 or newer and run `sample`.
 
 ```sh
 ./gradlew :sample:assembleDebug :typeflow-view:assembleRelease

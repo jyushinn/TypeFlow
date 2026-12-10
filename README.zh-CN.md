@@ -1,8 +1,8 @@
-# TypeFlow for Android
+# TypeFlow · Android 中英文混排自动间距
 
-面向 Android 应用内的多文字系统混排。TypeFlow 在显示和编辑时自动留白，原文字符保持不变。断行和连字符处理由 Android 原生排版完成。
+TypeFlow 是一个 Android 排版库，为 `TextView` 和 `EditText` 中相邻的汉字与拉丁字母或数字自动添加视觉间距。编辑和复制时保留原文，折行和连字符由 Android 原生排版处理。
 
-[English](README.md)
+[下载示例 APK](https://github.com/jyushinn/TypeFlow/releases/download/v0.1.0/TypeFlow-0.1.0.apk) · [下载 AAR](https://github.com/jyushinn/TypeFlow/releases/download/v0.1.0/typeflow-view-release.aar) · [发布记录](https://github.com/jyushinn/TypeFlow/releases) · [English](README.md)
 
 ## TypeFlow 提供什么
 
@@ -14,7 +14,9 @@
 
 ## 运行示例
 
-用 Android Studio 打开工程，配置 Android SDK Platform 37 和 JDK 17 或更高版本，运行 `sample`。可以切换间距、编辑并复制文本，还可以调整窗口宽度来观察折行。
+在 Android 13（API 33）或更高版本安装示例 APK，切换自动间距，观察 `连接Wi-Fi后重试` 的变化。缩窄窗口可以对比折行效果，编辑并复制文本可以检查原文是否保持不变。
+
+从源码构建时，用 Android Studio 打开工程，配置 Android SDK Platform 37 和 JDK 17 或更高版本，再运行 `sample`。
 
 ```sh
 ./gradlew :sample:assembleDebug :typeflow-view:assembleRelease
