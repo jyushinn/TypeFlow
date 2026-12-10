@@ -1,0 +1,11 @@
+<resources>
+    <attr name="typeFlowAutoSpace" format="boolean" />
+
+    <declare-styleable name="TypeFlowNativeDefaults">
+        <attr name="android:breakStrategy" />
+        <attr name="android:hyphenationFrequency" />
+        <attr name="android:inputType" />
+        <attr name="android:singleLine" />
+        <attr name="typeFlowAutoSpace" />
+    </declare-styleable>
+</resources>
